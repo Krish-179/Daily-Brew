@@ -1,0 +1,81 @@
+ticket_id,customer_phone,created_at,channel,message,status
+T501,9876500011,2026-11-26T11:00:00,whatsapp,where is my order??,open
+T502,9876500033,2026-11-26T12:30:00,email,"I never got my coffee, refund please",open
+T503,7179515575,2026-10-13T15:59:51,whatsapp,it says delivered but I didn't get it,open
+T504,8465215827,2026-10-21T06:10:05,whatsapp,it says delivered but I didn't get it,open
+T505,7525101131,2026-11-06T05:09:59,whatsapp,order shows shipped but not delivered yet,closed
+T506,9318576200,2026-11-08T01:11:18,phone,order shows shipped but not delivered yet,open
+T507,9812320217,2026-11-08T11:07:13,phone,why was my order returned?,open
+T508,8750539189,2026-11-08T21:32:59,whatsapp,it says delivered but I didn't get it,open
+T509,9318576200,2026-11-09T16:18:22,phone,mera order kahan hai?,open
+T510,9920615366,2026-11-15T01:07:04,email,one bottle was leaking in the box,closed
+T511,7525101131,2026-11-16T07:38:20,whatsapp,where is my order??,closed
+T512,7942223418,2026-11-16T09:54:31,instagram,"refund please, my order came back",open
+T513,6692376463,2026-11-17T06:30:24,email,it says delivered but I didn't get it,open
+T514,8756607878,2026-11-17T10:06:43,whatsapp,mera order kahan hai?,closed
+T515,6489653344,2026-11-18T10:58:00,instagram,one bottle was leaking in the box,open
+T516,9318576200,2026-11-19T14:28:24,email,tracking not updating since many days,closed
+T517,9610608225,2026-11-19T23:02:22,email,"I never got my coffee, refund please",closed
+T518,6148414205,2026-11-20T12:48:40,instagram,it says delivered but I didn't get it,open
+T519,7752343469,2026-11-20T21:33:50,email,it says delivered but I didn't get it,open
+T520,7527867976,2026-11-20T23:03:42,whatsapp,it says delivered but I didn't get it,open
+T521,6179608831,2026-11-21T01:34:15,instagram,it says delivered but I didn't get it,open
+T522,8158731581,2026-11-21T08:54:48,email,why was my order returned?,open
+T523,7283384668,2026-11-21T10:29:53,phone,where is my order??,closed
+T524,8792635311,2026-11-21T10:47:32,whatsapp,where is my order??,closed
+T525,8792635311,2026-11-21T13:48:04,whatsapp,order shows shipped but not delivered yet,closed
+T526,7300374888,2026-11-21T14:44:45,whatsapp,tracking not updating since many days,open
+T527,7703139586,2026-11-21T18:03:42,whatsapp,where is my order??,open
+T528,6258733313,2026-11-22T03:39:05,email,it says delivered but I didn't get it,closed
+T529,7929409102,2026-11-22T12:25:58,whatsapp,"I never got my coffee, refund please",open
+T530,8605139490,2026-11-23T09:51:01,email,it says delivered but I didn't get it,open
+T531,6596946126,2026-11-23T17:01:16,phone,order shows shipped but not delivered yet,closed
+T532,8363219820,2026-11-23T23:21:26,email,mera order kahan hai?,open
+T533,6711218976,2026-11-23T23:22:02,whatsapp,where is my order??,open
+T534,6877322099,2026-11-24T05:59:28,whatsapp,one bottle was leaking in the box,closed
+T535,7077171918,2026-11-24T08:07:27,whatsapp,one bottle was leaking in the box,closed
+T536,7254968639,2026-11-24T11:04:02,whatsapp,mera order kahan hai?,open
+T537,8104673927,2026-11-24T15:02:43,whatsapp,tracking not updating since many days,open
+T538,7823481654,2026-11-24T18:32:01,email,mera order kahan hai?,open
+T539,9739078869,2026-11-24T20:32:16,whatsapp,where is my order??,closed
+T540,8350922328,2026-11-25T01:47:12,email,tracking not updating since many days,closed
+T541,9715227557,2026-11-25T03:18:54,email,"I never got my coffee, refund please",open
+T542,7823481654,2026-11-25T08:20:51,whatsapp,order shows shipped but not delivered yet,open
+T543,7073213616,2026-11-25T09:45:56,email,tracking not updating since many days,closed
+T544,9749103170,2026-11-25T11:01:16,phone,one bottle was leaking in the box,open
+T545,8799770208,2026-11-25T11:36:59,whatsapp,where is my order??,open
+T546,7806245712,2026-11-25T12:08:51,whatsapp,"I never got my coffee, refund please",open
+T547,7334284974,2026-11-25T14:20:16,email,one bottle was leaking in the box,open
+T548,6938784925,2026-11-25T21:24:02,whatsapp,where is my order??,open
+T549,7703139586,2026-11-26T01:10:08,whatsapp,tracking not updating since many days,closed
+T550,8918587284,2026-11-26T06:32:20,email,"I never got my coffee, refund please",open
+T551,8104673927,2026-11-26T09:39:28,email,where is my order??,open
+T552,9615593242,2026-11-26T12:42:20,email,"I never got my coffee, refund please",closed
+T553,9474273266,2026-11-26T17:25:01,email,one bottle was leaking in the box,closed
+T554,9383185569,2026-11-26T17:52:40,email,one bottle was leaking in the box,open
+T555,7073213616,2026-11-26T19:51:59,email,tracking not updating since many days,open
+T556,9318576200,2026-11-26T20:39:14,whatsapp,order shows shipped but not delivered yet,closed
+T557,9374904855,2026-11-26T20:55:24,whatsapp,mera order kahan hai?,open
+T558,9031588018,2026-11-26T21:58:38,email,tracking not updating since many days,closed
+T559,7727854948,2026-11-26T22:06:05,instagram,order shows shipped but not delivered yet,closed
+T560,7334284974,2026-11-26T22:35:40,whatsapp,one bottle was leaking in the box,closed
+T561,6605602890,2026-11-26T22:43:37,whatsapp,when will my order ship?,open
+T562,7727854948,2026-11-26T23:31:42,email,tracking not updating since many days,open
+T563,9708539220,2026-11-27T00:14:49,email,where is my order??,open
+T564,7588786817,2026-11-27T01:06:17,whatsapp,mera order kahan hai?,open
+T565,6835479023,2026-11-27T01:33:17,whatsapp,one bottle was leaking in the box,open
+T566,9993009321,2026-11-27T02:49:20,email,it says delivered but I didn't get it,open
+T567,7254968639,2026-11-27T03:00:42,phone,order shows shipped but not delivered yet,open
+T568,8938179303,2026-11-27T05:09:06,whatsapp,tracking not updating since many days,open
+T569,9320234398,2026-11-27T06:23:03,whatsapp,where is my order??,open
+T570,6724683359,2026-11-27T06:29:21,whatsapp,order shows shipped but not delivered yet,open
+T571,9031588018,2026-11-27T07:09:36,email,tracking not updating since many days,closed
+T572,9374904855,2026-11-27T08:09:08,email,order shows shipped but not delivered yet,open
+T573,6596946126,2026-11-27T10:44:33,whatsapp,where is my order??,open
+T574,9708539220,2026-11-27T16:14:20,whatsapp,tracking not updating since many days,closed
+T575,6489653344,2026-11-27T19:54:59,whatsapp,one bottle was leaking in the box,closed
+T576,6161751349,2026-11-27T20:43:07,phone,where is my order,closed
+T577,6596946126,2026-11-27T22:00:40,whatsapp,order shows shipped but not delivered yet,open
+T578,7703139586,2026-11-27T22:21:31,whatsapp,where is my order??,open
+T579,7703139586,2026-11-27T22:35:52,phone,where is my order??,open
+T580,9220979947,2026-11-27T23:15:45,email,order packed but no tracking link,open
