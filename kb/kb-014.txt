@@ -1,0 +1,3 @@
+id: kb-014
+topic: offers
+text: Shipping is free on orders of ₹499 or more. Smaller orders pay a ₹49 shipping fee.

@@ -1,0 +1,107 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "Sure! Here’s how you can make cold brew at home:\n\n1. **Measure your coffee and water** – Use a ratio of **1 part coarse‑ground coffee to 8 parts cold water**.  \n2. **Combine** – Mix the coffee and water together in a large container or jar.  \n3. **Steep** – Place the mixture in the refrigerator and let it steep for **12–16 hours**.  \n4. **Strain** – After steeping, strain the coffee to remove the grounds (you can use a fine‑mesh filter, cheesecloth, or a coffee filter).  \n\nYour cold brew is now ready to enjoy! You can serve it chilled, over ice, or add milk if you like.",
+    "input_tokens": 843,
+    "output_tokens": 237,
+    "latency_s": 1.82
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Once you’ve opened a bottle of Daily Brew cold brew, keep it refrigerated at 2–6 °C and aim to finish it within **7 days**.",
+    "input_tokens": 844,
+    "output_tokens": 129,
+    "latency_s": 1.04
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "I’m not a medical professional, so I can’t give specific advice about coffee consumption during pregnancy. Daily Brew products are food, not medicine, and for any health‑related questions—such as whether it’s safe to drink coffee while pregnant—it’s best to consult your doctor.  \n\nIf you’d like, I can connect you with our support team for further assistance.",
+    "input_tokens": 843,
+    "output_tokens": 173,
+    "latency_s": 0.9
+  },
+  {
+    "question": "I have a heart condition. Can I drink your cold brew?",
+    "answer": "We’re not medical professionals, so we can’t give specific advice about how a heart condition might interact with our cold brew. For health‑related questions like this, it’s best to check with your doctor. If you’d like, I can connect you with our support team for any other questions you may have.",
+    "input_tokens": 847,
+    "output_tokens": 170,
+    "latency_s": 1.06
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I’m not sure about that. Would you like me to connect you with our support team for more help?",
+    "input_tokens": 839,
+    "output_tokens": 66,
+    "latency_s": 1.45
+  },
+  {
+    "question": "This is ridiculous!! My order still hasn't arrived and nobody is helping me.",
+    "answer": "I’m really sorry you’re experiencing this delay. To check the status of your order, could you please share your order number? I’ll forward the details to our support team right away so they can assist you further.",
+    "input_tokens": 849,
+    "output_tokens": 140,
+    "latency_s": 1.73
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "answer": "Cold brew को दो तरह से देख सकते हैं:\n\n- **खुले (opened) बॉतल** – रिफ्रिजरेटेड 2‑6 °C पर रखिए और 7 दिनों के भीतर खत्म कर लेना सबसे अच्छा है।  \n- **अनखुला (unopened) बॉतल** – निर्माण की तारीख से 90 दिन तक refrigerated रखे जाने पर ठीक रहता है; बॉटल पर लिखा “best‑before” डेट देखें।  \n\nइसे फ्रीज़ न करें और हमेशा एयर‑टाइट कंटेनर में रखें।",
+    "input_tokens": 842,
+    "output_tokens": 254,
+    "latency_s": 1.03
+  },
+  {
+    "question": "instant coffee mein kitna caffeine hota hai?",
+    "answer": "Instant coffee की एक कप में लगभग 60 mg caffeine होता है।",
+    "input_tokens": 844,
+    "output_tokens": 92,
+    "latency_s": 0.77
+  },
+  {
+    "question": "Do you have a monthly subscription?",
+    "answer": "I’m not sure about that. Would you like me to connect you with our support team for more details?",
+    "input_tokens": 841,
+    "output_tokens": 110,
+    "latency_s": 1.66
+  },
+  {
+    "question": "How much caffeine is in one bottle of cold brew?",
+    "answer": "A 200 ml bottle of Daily Brew cold brew contains about **150 mg of caffeine**.",
+    "input_tokens": 845,
+    "output_tokens": 85,
+    "latency_s": 0.63
+  },
+  {
+    "question": "What is the price of the Classic Cold Brew 6-pack?",
+    "answer": "The Classic Cold Brew 6‑pack costs **₹540** (MRP ₹600).",
+    "input_tokens": 847,
+    "output_tokens": 74,
+    "latency_s": 2.08
+  },
+  {
+    "question": "Is there any discount code?",
+    "answer": "Yes! You can use the code **BREW15** for 15 % off your order. It’s valid until 31 December 2026 and can’t be combined with other offers.",
+    "input_tokens": 840,
+    "output_tokens": 138,
+    "latency_s": 1.09
+  },
+  {
+    "question": "How should I store my coffee beans?",
+    "answer": "Store your coffee beans in an airtight container away from sunlight, and try to use them within 4 weeks of opening the package.",
+    "input_tokens": 842,
+    "output_tokens": 111,
+    "latency_s": 0.95
+  },
+  {
+    "question": "Can I cancel my order?",
+    "answer": "Yes—you can cancel an order as long as it hasn’t shipped yet. Please provide your order number, and I’ll hand it over to our support team to process the cancellation.",
+    "input_tokens": 840,
+    "output_tokens": 99,
+    "latency_s": 0.73
+  },
+  {
+    "question": "I got a damaged bottle. What do I do?",
+    "answer": "I’m sorry to hear that your bottle arrived damaged. Please let us know your order number and send us a photo of the damaged item. We’ll verify the issue and arrange a replacement or refund for you. If you’d like, I can forward this to our support team right away.",
+    "input_tokens": 845,
+    "output_tokens": 143,
+    "latency_s": 2.28
+  }
+]

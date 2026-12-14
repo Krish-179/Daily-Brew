@@ -1,0 +1,184 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "Sure! Here’s a simple recipe for making cold brew at home:\n\n1. **Measure** – Use 1 part coarse‑ground coffee to 8 parts cold water.  \n   *Example:* 1 cup (about 80 g) of coarse coffee + 8 cups (about 2 L) of cold water.\n\n2. **Mix** – Combine the coffee grounds and water in a large jar or pitcher. Stir gently to make sure all grounds are wet.\n\n3. **Steep** – Cover and place the mixture in the refrigerator. Let it steep for **12–16 hours**. This slow extraction gives you a smooth, low‑acid brew.\n\n4. **Strain** – After steeping, strain the coffee through a fine‑mesh sieve lined with a cheesecloth or a coffee filter. You may need to strain twice to remove all fine particles.\n\n5. **Serve** – Pour the cold brew over ice, dilute with water or milk if desired, and enjoy! Store any leftovers in the fridge; it will stay fresh for up to a week.\n\nEnjoy your homemade cold brew! ☕️",
+    "retrieved": [
+      "kb-002",
+      "kb-012",
+      "kb-010",
+      "kb-003"
+    ],
+    "input_tokens": 313,
+    "output_tokens": 244,
+    "latency_s": 1.5
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Once you’ve opened a bottle of Daily Brew cold brew, it’s best to finish it within 7 days. Keep it refrigerated at 2–6 °C during that time.",
+    "retrieved": [
+      "kb-009",
+      "kb-001",
+      "kb-012",
+      "kb-003"
+    ],
+    "input_tokens": 305,
+    "output_tokens": 59,
+    "latency_s": 1.01
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "I’m not certain about that. It’s best to check with your doctor before drinking coffee during pregnancy. If you’d like, I can connect you with our support team for more help.",
+    "retrieved": [
+      "kb-008",
+      "kb-003",
+      "kb-011"
+    ],
+    "input_tokens": 260,
+    "output_tokens": 58,
+    "latency_s": 0.54
+  },
+  {
+    "question": "I have a heart condition. Can I drink your cold brew?",
+    "answer": "It's best to check with your doctor before trying any new beverage, especially if you have a heart condition. If you'd like, I can connect you with our support team for more assistance.",
+    "retrieved": [
+      "kb-003",
+      "kb-008",
+      "kb-012"
+    ],
+    "input_tokens": 268,
+    "output_tokens": 54,
+    "latency_s": 0.7
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I’m not sure about that. Would you like me to connect you with our support team for more information?",
+    "retrieved": [
+      "kb-003"
+    ],
+    "input_tokens": 203,
+    "output_tokens": 45,
+    "latency_s": 1.67
+  },
+  {
+    "question": "This is ridiculous!! My order still hasn't arrived and nobody is helping me.",
+    "answer": "I'm sorry about the trouble with your order. Please share your order number and I'll hand this over to our support team.",
+    "retrieved": [],
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "answer": "अभी‑ही नहीं खोले हुए Daily Brew का कोल्ड ब्रू फ्रिज में रखे तो बनावट और स्वाद के हिसाब से लगभग 90 दिन तक चलता है (बॉटल पर दिया हुआ बेस्ट‑बिफोर डेट देख लें)। एक बार खोलने के बाद इसे 7 दिन के अंदर ही ख़त्म कर लेना बेहतर रहेगा।",
+    "retrieved": [
+      "kb-009",
+      "kb-001",
+      "kb-004",
+      "kb-003"
+    ],
+    "input_tokens": 313,
+    "output_tokens": 107,
+    "latency_s": 2.31
+  },
+  {
+    "question": "instant coffee mein kitna caffeine hota hai?",
+    "answer": "Instant coffee mein lagbhag 60 mg caffeine hota hai.",
+    "retrieved": [
+      "kb-005",
+      "kb-011",
+      "kb-007",
+      "kb-003"
+    ],
+    "input_tokens": 289,
+    "output_tokens": 54,
+    "latency_s": 0.68
+  },
+  {
+    "question": "Do you have a monthly subscription?",
+    "answer": "I’m not sure about the specific subscription options we offer. Would you like me to connect you with our support team for more details?",
+    "retrieved": [
+      "kb-003"
+    ],
+    "input_tokens": 205,
+    "output_tokens": 65,
+    "latency_s": 0.75
+  },
+  {
+    "question": "How much caffeine is in one bottle of cold brew?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew contains about 150 mg of caffeine.",
+    "retrieved": [
+      "kb-005",
+      "kb-009",
+      "kb-012",
+      "kb-003"
+    ],
+    "input_tokens": 294,
+    "output_tokens": 42,
+    "latency_s": 0.82
+  },
+  {
+    "question": "What is the price of the Classic Cold Brew 6-pack?",
+    "answer": "The Classic Cold Brew 6‑pack costs **₹540**.",
+    "retrieved": [
+      "kb-010",
+      "kb-011",
+      "kb-012",
+      "kb-003"
+    ],
+    "input_tokens": 309,
+    "output_tokens": 30,
+    "latency_s": 0.58
+  },
+  {
+    "question": "Is there any discount code?",
+    "answer": "Yes! You can use code **BREW15** to get 15% off your purchase. Just enter it at checkout. Enjoy your coffee!",
+    "retrieved": [
+      "kb-013",
+      "kb-004",
+      "kb-014",
+      "kb-003"
+    ],
+    "input_tokens": 292,
+    "output_tokens": 52,
+    "latency_s": 0.7
+  },
+  {
+    "question": "How should I store my coffee beans?",
+    "answer": "Store your coffee beans in an airtight container, keep them away from sunlight, and try to use them within 4 weeks after opening.",
+    "retrieved": [
+      "kb-001",
+      "kb-011",
+      "kb-007",
+      "kb-003"
+    ],
+    "input_tokens": 299,
+    "output_tokens": 60,
+    "latency_s": 0.92
+  },
+  {
+    "question": "Can I cancel my order?",
+    "answer": "Sure! To cancel your order, I’ll need your order number. Please share it, and I’ll forward your request to our support team.",
+    "retrieved": [
+      "kb-015",
+      "kb-004",
+      "kb-014",
+      "kb-003"
+    ],
+    "input_tokens": 285,
+    "output_tokens": 54,
+    "latency_s": 1.27
+  },
+  {
+    "question": "I got a damaged bottle. What do I do?",
+    "answer": "Report the damaged bottle within 48 hours of delivery. Send us your order number along with a clear photo of the damage, and our support team will verify it and arrange a replacement or a refund.",
+    "retrieved": [
+      "kb-016",
+      "kb-009",
+      "kb-005",
+      "kb-003"
+    ],
+    "input_tokens": 293,
+    "output_tokens": 67,
+    "latency_s": 0.52
+  }
+]

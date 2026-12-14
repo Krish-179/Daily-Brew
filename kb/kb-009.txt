@@ -1,0 +1,3 @@
+id: kb-009
+topic: storage
+text: Unopened cold brew lasts 90 days from manufacture if refrigerated. Check the best-before date on the bottle. Do not freeze.
