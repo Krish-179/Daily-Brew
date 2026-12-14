@@ -1,6 +1,7 @@
 .env
 .venv/
-__pycache__/orders.db
+__pycache__/
+orders.db
 test.db
 sent_replies.csv
 tickets.csv
