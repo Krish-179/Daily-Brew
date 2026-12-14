@@ -3,3 +3,5 @@
 __pycache__/orders.db
 test.db
 sent_replies.csv
+tickets.csv
+orders.csv
