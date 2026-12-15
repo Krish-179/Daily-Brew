@@ -1,7 +1,7 @@
 [
   {
     "question": "How do I make cold brew at home?",
-    "answer": "Sure! Here’s a simple recipe for making cold brew at home:\n\n1. **Ingredients**  \n   - 1 part coarse‑ground coffee (use a medium‑coarse grind)  \n   - 8 parts cold water  \n\n2. **Mix**  \n   - Combine the coffee grounds and water in a large jar or pitcher. Stir gently to make sure all the grounds are wet.\n\n3. **Steep**  \n   - Cover and place the mixture in the refrigerator.  \n   - Let it steep for **12–16 hours**. This slow, cold extraction brings out smooth, low‑acid flavors.\n\n4. **Strain**  \n   - After steeping, strain the coffee through a fine mesh sieve, cheesecloth, or a coffee filter to remove the grounds. You may need to strain it twice for a clearer brew.\n\n5. **Serve**  \n   - Pour the cold brew over ice, add milk or a splash of water if you like it lighter, and enjoy!  \n   - Store any leftover brew in the fridge; it stays fresh for up to a week.\n\nEnjoy your homemade cold brew! If you have any other questions, just let me know.",
+    "answer": "Sure! Here’s a simple recipe for making cold brew at home:\n\n1. **Ingredients**  \n   - 1 part coarse‑ground coffee (use a medium‑coarse grind)  \n   - 8 parts cold water  \n\n2. **Mix**  \n   - Combine the coffee grounds and water in a large jar or pitcher. Stir gently to make sure all the grounds are wet.\n\n3. **Steep**  \n   - Cover and place the mixture in the refrigerator.  \n   - Let it steep for **12–16 hours**. This slow, cold extraction brings out smooth, low‑acid flavors.\n\n4. **Strain**  \n   - After steeping, strain the coffee through a fine mesh sieve, cheesecloth, or a coffee filter to remove the grounds. You may need to strain it twice for a clearer brew.\n\n5. **Serve**  \n   - Pour the cold brew over ice, add milk or a splash of water if you like it lighter, and enjoy!  \n   - Store any leftover brew in the fridge;\n\nEnjoy your homemade cold brew! If you have any other questions, just let me know.",
     "retrieved": [
       "kb-002",
       "kb-012",
@@ -82,7 +82,7 @@
   },
   {
     "question": "instant coffee mein kitna caffeine hota hai?",
-    "answer": "Instant coffee mein ek cup (≈150 ml) mein lag‑bhag 60 mg caffeine hota hai.",
+    "answer": "Instant coffee mein ek cup mein lag‑bhag 60 mg caffeine hota hai.",
     "retrieved": [
       "kb-005",
       "kb-011",
